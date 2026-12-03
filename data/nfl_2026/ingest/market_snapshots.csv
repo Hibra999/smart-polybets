@@ -397,3 +397,4 @@ snapshot_date,snapshot_utc,tournament_id,fixture_id,kickoff_utc,home,away,pick_s
 2026-11-29,2026-11-29T19:58:38.119468+00:00,nfl_2026,2026_12_WAS_ARI,2026-11-29T21:25:00+00:00,Cardinals,Commanders,AWAY_WIN,,,,polymarket-live,0.689314,,,,[],,,,,,,,,,,SKIP,NO_TRADE,WON,{},,,,,
 2026-12-01,2026-12-01T01:04:34.912491+00:00,nfl_2026,2026_12_CAR_TB,2026-12-01T01:15:00+00:00,Buccaneers,Panthers,HOME_WIN,,,,polymarket-live,0.636692,,,,[],,,,,,,,,,,SKIP,NO_TRADE,LOST,{},,,,,
 2026-12-02,2026-12-02T10:09:02.743400+00:00,nfl_2026,2026_13_KC_LA,2026-12-04T01:15:00+00:00,Rams,Chiefs,AWAY_WIN,,,,polymarket-live,0.609468,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
+2026-12-03,2026-12-03T14:30:58.474790+00:00,nfl_2026,2026_13_KC_LA,2026-12-04T01:15:00+00:00,Rams,Chiefs,AWAY_WIN,,,,polymarket-live,0.609468,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
