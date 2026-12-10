@@ -433,3 +433,4 @@ snapshot_date,snapshot_utc,tournament_id,fixture_id,kickoff_utc,home,away,pick_s
 2026-12-06,2026-12-06T19:55:40.520121+00:00,nfl_2026,2026_13_WAS_TEN,2026-12-06T18:00:00+00:00,Titans,Commanders,AWAY_WIN,,,,polymarket-live,0.793285,,,,[],,,,,,,,,,,SKIP,NO_TRADE,LOST,{},,,,,
 2026-12-08,2026-12-08T01:18:05.432850+00:00,nfl_2026,2026_13_DAL_SEA,2026-12-08T01:15:00+00:00,Seahawks,Cowboys,HOME_WIN,,,,polymarket-live,0.614697,,,,[],,,,,,,,,,,SKIP,NO_TRADE,WON,{},,,,,
 2026-12-08,2026-12-08T23:08:28.651864+00:00,nfl_2026,2026_14_MIN_NE,2026-12-11T01:15:00+00:00,Patriots,Vikings,AWAY_WIN,,,,polymarket-live,0.638573,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
+2026-12-10,2026-12-10T02:26:10.123460+00:00,nfl_2026,2026_14_MIN_NE,2026-12-11T01:15:00+00:00,Patriots,Vikings,AWAY_WIN,,,,polymarket-live,0.638573,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
