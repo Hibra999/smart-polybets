@@ -472,3 +472,4 @@ snapshot_date,snapshot_utc,tournament_id,fixture_id,kickoff_utc,home,away,pick_s
 2026-12-13,2026-12-13T03:58:55.894477+00:00,nfl_2026,2026_14_TEN_DET,2026-12-13T18:00:00+00:00,Lions,Titans,HOME_WIN,,,,polymarket-live,0.906398,,,,[],,,,,,,,,,,SKIP,NO_TRADE,WON,{},,,,,
 2026-12-14,2026-12-14T03:16:34.034435+00:00,nfl_2026,2026_14_BUF_GB,2026-12-14T01:20:00+00:00,Packers,Bills,AWAY_WIN,,,,polymarket-live,0.713374,,,,[],,,,,,,,,,,SKIP,NO_TRADE,WON,{},,,,,
 2026-12-29,2026-12-29T19:39:21.375199+00:00,nfl_2026,2026_17_BAL_CIN,2027-01-01T01:15:00+00:00,Bengals,Ravens,HOME_WIN,,,,polymarket-live,0.509043,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
+2026-12-30,2026-12-30T19:03:21.524264+00:00,nfl_2026,2026_17_BAL_CIN,2027-01-01T01:15:00+00:00,Bengals,Ravens,HOME_WIN,,,,polymarket-live,0.509043,,,,[],,,,,,,,,,,SKIP,NO_TRADE,,{},,,,,
